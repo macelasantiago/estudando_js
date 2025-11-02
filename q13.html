@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ocultar e Mostrar Parágrafo</title>
+</head>
+<body>
+
+  <p id="meuParagrafo">Este é um parágrafo que pode ser ocultado ou mostrado!</p>
+
+  <button id="botaoOcultar">Ocultar</button>
+  <button id="botaoMostrar">Mostrar</button>
+
+  <script>
+    const paragrafo = document.getElementById('meuParagrafo');
+    const botaoOcultar = document.getElementById('botaoOcultar');
+    const botaoMostrar = document.getElementById('botaoMostrar');
+
+    botaoOcultar.addEventListener('click', function() {
+      paragrafo.style.display = 'none';
+    });
+
+    botaoMostrar.addEventListener('click', function() {
+      paragrafo.style.display = 'block';
+    });
+  </script>
+
+</body>
+</html>

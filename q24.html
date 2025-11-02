@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redimensionar Imagem</title>
+</head>
+<body>
+
+  <img id="imagem" src="imagem2.jpg" alt="mine">
+
+  <br><br>
+  <button onclick="tamanhoPequeno()">Pequena</button>
+  <button onclick="tamanhoMedio()">Média</button>
+  <button onclick="tamanhoGrande()">Grande</button>
+
+  <script>
+    function tamanhoPequeno() {
+      document.getElementById('imagem').style.width = '100px';
+      document.getElementById('imagem').style.height = '100px';
+    }
+
+    function tamanhoMedio() {
+      document.getElementById('imagem').style.width = '300px';
+      document.getElementById('imagem').style.height = '300px';
+    }
+
+    function tamanhoGrande() {
+      document.getElementById('imagem').style.width = '500px';
+      document.getElementById('imagem').style.height = '500px';
+    }
+  </script>
+
+</body>
+</html>

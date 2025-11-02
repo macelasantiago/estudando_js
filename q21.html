@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Criar Div Dinamicamente</title>
+  <style>
+    .nova-div {
+      padding: 10px;
+      margin: 8px 0;
+      background-color: #e0f7fa;
+      border: 1px solid #00acc1;
+      width: 200px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="criarDiv()">Criar Div</button>
+
+  <script>
+    function criarDiv() {
+
+      const novaDiv = document.createElement('div');
+      
+      novaDiv.textContent = 'Novo Div';
+      
+      novaDiv.className = 'nova-div';
+      
+      document.body.appendChild(novaDiv);
+    }
+  </script>
+
+</body>
+</html>

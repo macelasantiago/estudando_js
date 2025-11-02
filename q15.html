@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alterar Texto</title>
+</head>
+<body>
+
+  <h1 id="titulo">Texto original</h1>
+  <button onclick="alterarTexto()">Clique para alterar</button>
+
+  <script>
+    function alterarTexto() {
+      const elemento = document.getElementById("titulo");
+      if (elemento) {
+        elemento.textContent = "Olá, Mundo!";
+      }
+    }
+  </script>
+
+</body>
+</html>

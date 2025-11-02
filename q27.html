@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cor de Fundo com Select</title>
+</head>
+<body>
+
+  <label for="corFundo">Escolha uma cor de fundo:</label>
+  <select id="corFundo" onchange="mudarCorFundo()">
+    <option value="white">Branco</option>
+    <option value="blue">Azul</option>
+    <option value="green">Verde</option>
+    <option value="white">Branco</option>
+  </select>
+
+  <script>
+    function mudarCorFundo() {
+      const select = document.getElementById('corFundo');
+      document.body.style.backgroundColor = select.value;
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dobro de um Número</title>
+</head>
+<body>
+
+  <label for="entrada">Digite um número:</label>
+  <input type="number" id="entrada" placeholder="Ex: 5">
+  <br><br>
+  <button onclick="calcularDobro()">Calcular Dobro</button>
+  <p id="resultado">Resultado aparecerá aqui</p>
+
+  <script>
+    function calcularDobro() {
+
+      const valor = document.getElementById('entrada').value;
+
+      if (valor === '') {
+        document.getElementById('resultado').textContent = 'Por favor, digite um número.';
+        return;
+      }
+
+      const numero = parseFloat(valor);
+      const dobro = numero * 2;
+
+      document.getElementById('resultado').textContent = `O dobro de ${numero} é ${dobro}.`;
+    }
+  </script>
+
+</body>
+</html>

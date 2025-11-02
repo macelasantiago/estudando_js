@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verificar Par ou Ímpar</title>
+  <style>
+    #par {
+      width: 200px;
+      height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      color: white;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="par">Resultado aqui</div>
+  <br>
+  <button onclick="testarNumero(4)">Testar com 4 (par)</button>
+  <button onclick="testarNumero(7)">Testar com 7 (ímpar)</button>
+
+  <script>
+    function verificarParOuImpar(numero) {
+      const elemento = document.getElementById('par');
+      
+      if (numero % 2 === 0) {
+        elemento.style.backgroundColor = 'green';
+        elemento.textContent = `${numero} é par`;
+      } else {
+        elemento.style.backgroundColor = 'red';
+        elemento.textContent = `${numero} é ímpar`;
+      }
+    }
+
+    function testarNumero(n) {
+      verificarParOuImpar(n);
+    }
+  </script>
+
+</body>
+</html>

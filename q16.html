@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destacar Parágrafos</title>
+  <style>
+    .item {
+      padding: 10px;
+      margin: 5px 0;
+      border: 1px solid #ccc;
+    }
+
+    .destaque {
+      background-color: yellow;
+    }
+  </style>
+</head>
+<body>
+
+  <p class="item">Primeiro parágrafo</p>
+  <p class="item">Segundo parágrafo</p>
+  <p class="item">Terceiro parágrafo</p>
+
+  <br>
+  <button onclick="destacarItens()">Destacar todos</button>
+
+  <script>
+    function destacarItens() {
+
+      const itens = document.querySelectorAll('.item');
+      
+      itens.forEach(paragrafo => {
+        paragrafo.classList.add('destaque');
+      });
+    }
+  </script>
+</body>
+</html>

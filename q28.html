@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inverter Nomes</title>
+</head>
+<body>
+
+  <input type="text" id="nome1">
+  <input type="text" id="nome2">
+  <input type="text" id="nome3">
+  <input type="text" id="nome4">
+  <input type="text" id="nome5">
+
+  <br><br>
+  <button onclick="inverterNomes()">Inverter</button>
+
+  <script>
+    function inverterNomes() {
+      const ids = ['nome1', 'nome2', 'nome3', 'nome4', 'nome5'];
+      const valores = ids.map(id => document.getElementById(id).value);
+      const invertidos = valores.reverse();
+      
+      ids.forEach((id, index) => {
+        document.getElementById(id).value = invertidos[index];
+      });
+    }
+  </script>
+
+</body>
+</html>

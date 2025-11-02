@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soma de Números</title>
+</head>
+<body>
+
+  <h2>Soma de um Array de Números</h2>
+  <p id="resultado">Aguardando cálculo...</p>
+
+  <br>
+  <button onclick="calcularSoma([10, 20, 30])">Somar [10, 20, 30]</button>
+  <button onclick="calcularSoma([1, 2, 3, 4, 5])">Somar [1, 2, 3, 4, 5]</button>
+
+  <script>
+    function exibirSoma(numeros) {
+      // Calcula a soma usando reduce
+      const soma = numeros.reduce((total, num) => total + num, 0);
+      
+      document.getElementById('resultado').textContent = `Soma total: ${soma}`;
+    }
+
+    function calcularSoma(arr) {
+      exibirSoma(arr);
+    }
+  </script>
+
+</body>
+</html>

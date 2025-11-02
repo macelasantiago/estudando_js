@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria de Imagens</title>
+  <style>
+    #principal {
+      width: 500px;
+      height: 400px;
+      border: 2px solid #ccc;
+      margin: 10px 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #principal img {
+      max-width: 100%;
+      max-height: 100%;
+    }
+    .miniatura {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      margin: 5px;
+      cursor: pointer;
+      border: 1px solid #999;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="principal">
+    <img id="imagemPrincipal" src="imagem.jpg" alt="Imagem principal">
+  </div>
+
+  <img class="miniatura" src="imagem.jpg" alt="Miniatura 1">
+  <img class="miniatura" src="imagem.jpg" alt="Miniatura 2">
+  <img class="miniatura" src="imagem.jpg" alt="Miniatura 3">
+
+  <script>
+    const miniaturas = document.querySelectorAll('.miniatura');
+    const imagemPrincipal = document.getElementById('imagemPrincipal');
+
+    miniaturas.forEach(mini => {
+      mini.addEventListener('click', function() {
+        imagemPrincipal.src = this.src;
+      });
+    });
+  </script>
+
+</body>
+</html>
